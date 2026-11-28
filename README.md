@@ -4,6 +4,8 @@ Panth_ClaudeAi adds a chat assistant to the Magento 2 admin that uses the Anthro
 
 Product page: [Magento 2 Claude AI Automation](https://kishansavaliya.com/magento-2-claude-ai.html)
 
+Built by [Kishan Savaliya](https://kishansavaliya.com/about). Need it installed or customised, or need other Magento 2 work? [Hire me](https://kishansavaliya.com/hire-me).
+
 ![Ask Claude chat page](docs/images/admin-ask-claude-empty.png)
 
 ## Features
