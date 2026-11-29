@@ -328,7 +328,7 @@ Changes the assistant made to products, categories, CMS content, orders and conf
 ## Support
 
 - Product page: [Magento 2 Claude AI Automation](https://kishansavaliya.com/magento-2-claude-ai.html)
-- Contact: [kishansavaliya.com/contact](https://kishansavaliya.com/contact)
+- Discord: [discord.gg/jkpZJfQGYP](https://discord.gg/jkpZJfQGYP)
 - Email: kishansavaliyakb@gmail.com
 - Issues: [GitHub issues](https://github.com/mage2sk/magento2-claude-ai/issues)
 
