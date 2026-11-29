@@ -4,6 +4,14 @@ All notable changes to this extension are documented here. The format
 is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/).
 
+## [1.9.4] - 2026-11-29
+
+### Added
+- PHP 8.5 support. Magento 2.4.9 runs on PHP 8.5; the module was linted and its unit tests pass on PHP 8.5 with no deprecation notices.
+
+### Fixed
+- The Claude API client no longer calls `curl_close()`, which has had no effect since PHP 8.0 and is deprecated in PHP 8.5.
+
 ## [1.9.3] - 2026-10-05
 
 ### Security
